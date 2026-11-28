@@ -18,21 +18,11 @@ still needs verification in each harness, especially for multi-model delegation.
 | `council` | "council" | Gets review from three models from different providers, and loops until they agree. |
 | `sol-loop` | "sol loop" | Reviews a change with GPT Sol in a loop until both agents agree. |
 | `file-pr` | "file a PR" | Files a short PR that leads with the problem, not an inventory of changes. |
-| `takeover` | "take over" | Finishes someone else's PR, branch, or agent thread, and keeps their credit. |
 | `babysit-pr` | "babysit" | Watches a PR through CI and review bots, and fixes the real findings. |
-| `modernize` | "modernize" | Rebases an old PR and decides if it should still exist. |
 | `leaving-pr-comments` | (automatic) | Formats comments that an agent posts on your behalf. |
 | `grill-me` | "grill me" | Starts an interview to sharpen a plan or design, using `grilling`. |
 | `grilling` | "grill my plan" | Interviews you through the decisions and dependencies in a plan. |
-| `interface-review` | "interface-review" | Reviews interface regressions introduced by a branch, PR, or uncommitted change. |
-| `better-interface` | "review this interface" | Combines accessibility, layout, writing, typography, color, and UI reviews. |
-| `better-accessibility` | "check accessibility" | Reviews keyboard access, focus, ARIA, forms, motion, and zoom. |
-| `better-layout` | "improve the layout" | Improves grouping, alignment, responsive structure, and reading order. |
-| `better-writing` | "improve interface copy" | Improves labels, errors, empty states, and confirmations. |
-| `better-typography` | "improve typography" | Reviews type scale, spacing, font features, wrapping, and punctuation. |
-| `better-colors` | "improve colors" | Builds palettes and semantic tokens, converts colors, and checks contrast. |
-| `better-ui` | "polish the UI" | Polishes surfaces, icons, alignment, shadows, and motion. |
-| `make-interfaces-feel-better` | "make interfaces feel better" | Improves the small visual and interaction details of an interface. |
+| `impeccable` | "impeccable" | Designs, critiques, audits, and polishes frontend interfaces. |
 | `openspec-explore` | "openspec explore" | Explores ideas, investigates problems, and clarifies requirements. |
 | `openspec-propose` | "openspec propose" | Creates a change proposal with design, specs, and implementation tasks. |
 | `openspec-new-change` | "openspec new change" | Starts a new change with an empty planning scaffold. |
@@ -48,9 +38,7 @@ still needs verification in each harness, especially for multi-model delegation.
 
 Some skills call others. The full install below includes their dependencies:
 `full-send` uses `sol-loop`, `file-pr`, and `babysit-pr`; `full-stop` uses
-`full-send`; `takeover` uses `modernize`, `file-pr`, `babysit-pr`, and
-`leaving-pr-comments`. PR workflows use `leaving-pr-comments`. `grill-me` uses
-`grilling`; `interface-review` uses `better-interface` and the six domain skills.
+`full-send`. PR workflows use `leaving-pr-comments`. `grill-me` uses `grilling`.
 
 Imported skills include their references, agent metadata where provided, and
 licenses. Source revisions and attribution are in [THIRD_PARTY.md](THIRD_PARTY.md).
@@ -93,6 +81,9 @@ synchronized automatically. bstack uses a fresh Git history; original license at
 
 - An authenticated [GitHub CLI](https://cli.github.com) (`gh`).
 - `python3` for `babysit-pr`'s `pr-wait` script.
+- `impeccable` downloads its engine binary from GitHub releases into
+  `~/.impeccable/bin/` on first run. Copying the skill does not install its
+  design hook or subagents; run `npx impeccable install` for those.
 - `council` and `sol-loop` need subagents on other providers' models. T3 Code
   does this with `delegate_task`. Otherwise you need a harness that can run
   those models.
