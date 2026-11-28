@@ -13,15 +13,6 @@ These are vendored snapshots. To update, review the upstream diff against this
 revision, replace the imported files, preserve their license files, and record the
 new revision here. Local customizations should be reviewed before replacing files.
 
-## jakubkrehel/skills
-
-- Source: https://github.com/jakubkrehel/skills
-- Revision: `592aedc44d7d5b3e29740984252902f3e5402a1c`
-- Imported: 2026-10-27
-- Skills: `interface-review`, `better-interface`, `better-accessibility`, `better-layout`, `better-writing`, `better-typography`, `better-colors`, `better-ui`.
-- Content: complete upstream skill directories, copied without changes.
-- License: upstream MIT license included in each imported skill directory.
-
 ## mattpocock/skills
 
 - Source: https://github.com/mattpocock/skills
@@ -31,11 +22,14 @@ new revision here. Local customizations should be reviewed before replacing file
 - Content: complete upstream skill directories, copied without changes.
 - License: upstream MIT license included in each imported skill directory.
 
-## jakubkrehel/make-interfaces-feel-better
+## pbakaus/impeccable
 
-- Source: https://github.com/jakubkrehel/make-interfaces-feel-better
-- Revision: `35545ea1512ad59fa463e6b1f95ca9c052981fe6`
-- Imported: 2026-10-27
-- Skills: `make-interfaces-feel-better`.
-- Content: complete upstream skill directories, copied without changes.
-- License: upstream MIT license included in each imported skill directory.
+- Source: https://github.com/pbakaus/impeccable
+- Revision: `2fc5e1459efbbf06d92c7306517c286bf12490cf` (skill version 4.11.1)
+- Imported: 2026-11-28
+- Skills: `impeccable`.
+- Content: upstream's generic Agent Skills build, `.agents/skills/impeccable/`, copied
+  without changes. Upstream builds a separate copy for each harness. This one uses
+  `$impeccable` invocation and `.agents/skills/impeccable` as its fallback script path.
+- License: Apache 2.0. Upstream `LICENSE` and `NOTICE.md` are included in the skill
+  directory.
