@@ -33,3 +33,14 @@ new revision here. Local customizations should be reviewed before replacing file
   `$impeccable` invocation and `.agents/skills/impeccable` as its fallback script path.
 - License: Apache 2.0. Upstream `LICENSE` and `NOTICE.md` are included in the skill
   directory.
+
+## DietrichGebert/ponytail
+
+- Source: https://github.com/DietrichGebert/ponytail
+- Revision: `ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10`
+- Imported: 2026-11-29
+- Skills: `ponytail`.
+- Content: upstream `skills/ponytail/SKILL.md`, copied without changes. The other
+  upstream skills are not imported.
+- License: MIT, copyright (c) 2026 DietrichGebert. Upstream `LICENSE` is included
+  in the skill directory.
