@@ -22,6 +22,7 @@ still needs verification in each harness, especially for multi-model delegation.
 | `leaving-pr-comments` | (automatic) | Formats comments that an agent posts on your behalf. |
 | `grill-me` | "grill me" | Starts an interview to sharpen a plan or design, using `grilling`. |
 | `grilling` | "grill my plan" | Interviews you through the decisions and dependencies in a plan. |
+| `ponytail` | "ponytail" | Lazy senior dev mode: the smallest change that fully solves the task. |
 | `impeccable` | "impeccable" | Designs, critiques, audits, and polishes frontend interfaces. |
 | `openspec-explore` | "openspec explore" | Explores ideas, investigates problems, and clarifies requirements. |
 | `openspec-propose` | "openspec propose" | Creates a change proposal with design, specs, and implementation tasks. |
