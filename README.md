@@ -58,7 +58,16 @@ Add `hermes-agent` to the agent list if wanted. These commands install skill fil
 they do not configure providers, MCP servers, extensions, or delegation tools.
 
 Use `bunx skills check` and `bunx skills update <skill-names> --global --yes`
-for tracked remote updates. A Git push alone does not update other machines.
+for tracked remote updates. `update` only refreshes skills that are already
+installed. To pick up skills newly added to bstack, rerun the install command.
+Neither command removes skills that bstack has dropped, so remove those
+explicitly:
+
+```bash
+bunx skills remove <skill-names> --global --yes
+```
+
+A Git push alone does not update other machines.
 To try local edits before publishing, run the install command from this checkout
 with `.` in place of `MrM0bi/bstack`.
 
