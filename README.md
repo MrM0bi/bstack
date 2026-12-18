@@ -19,6 +19,7 @@ still needs verification in each harness, especially for multi-model delegation.
 | `sol-loop` | "sol loop" | Reviews a change with GPT Sol in a loop until both agents agree. |
 | `file-pr` | "file a PR" | Files a short PR that leads with the problem, not an inventory of changes. |
 | `babysit-pr` | "babysit" | Watches a PR through CI and review bots, and fixes the real findings. |
+| `modernize` | "modernize" | Rebases an old PR and decides if it should still exist. |
 | `leaving-pr-comments` | (automatic) | Formats comments that an agent posts on your behalf. |
 | `grill-me` | "grill me" | Starts an interview to sharpen a plan or design, using `grilling`. |
 | `grilling` | "grill my plan" | Interviews you through the decisions and dependencies in a plan. |
