@@ -20,6 +20,7 @@ still needs verification in each harness, especially for multi-model delegation.
 | `file-pr` | "file a PR" | Files a short PR that leads with the problem, not an inventory of changes. |
 | `babysit-pr` | "babysit" | Watches a PR through CI and review bots, and fixes the real findings. |
 | `modernize` | "modernize" | Rebases an old PR and decides if it should still exist. |
+| `catch-up` | "catch up" | Gets you back into an old thread: drops and cleans up obsolete work, or modernizes it and summarizes where it stands. |
 | `leaving-pr-comments` | (automatic) | Formats comments that an agent posts on your behalf. |
 | `grill-me` | "grill me" | Starts an interview to sharpen a plan or design, using `grilling`. |
 | `grilling` | "grill my plan" | Interviews you through the decisions and dependencies in a plan. |
@@ -39,8 +40,8 @@ still needs verification in each harness, especially for multi-model delegation.
 | `openspec-onboard` | "openspec onboard" | Guides you through a complete OpenSpec workflow. |
 
 Some skills call others. The full install below includes their dependencies:
-`full-send` uses `sol-loop`, `file-pr`, and `babysit-pr`; `full-stop` uses
-`full-send`. PR workflows use `leaving-pr-comments`. `grill-me` uses `grilling`.
+`full-send` and `full-stop` use `sol-loop`, `file-pr`, and `babysit-pr`.
+PR workflows and `catch-up` use `leaving-pr-comments`. `grill-me` uses `grilling`.
 
 Imported skills include their references, agent metadata where provided, and
 licenses. Source revisions and attribution are in [THIRD_PARTY.md](THIRD_PARTY.md).
